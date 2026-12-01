@@ -12,7 +12,9 @@ the drifting islets, and you learn to read the sky before the next wave.
 
 ## Play it
 
-Run a static server from the repo root and open it in a desktop browser:
+**Play it in your browser: <https://sendori.github.io/sunderstone/>**
+
+Or run it locally from the repo root:
 
 ```sh
 node serve.ts
