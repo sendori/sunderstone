@@ -1,0 +1,21 @@
+{
+  "_comment": "Screenshot index: each entry ties a file in screenshots/ to the ?query URL that produced it; because entries sort by name, the first is the cover.",
+  "shots": [
+    {
+      "name": "1-start.jpg",
+      "query": "?shot=title&seed=7"
+    },
+    {
+      "name": "2-play.jpg",
+      "query": "?shot=isle&seed=7"
+    },
+    {
+      "name": "3-crumble.jpg",
+      "query": "?shot=crumble&seed=7"
+    },
+    {
+      "name": "4-end.jpg",
+      "query": "?shot=fall&seed=7"
+    }
+  ]
+}
