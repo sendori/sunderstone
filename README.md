@@ -47,7 +47,7 @@ e.g. `npx serve .`.)
 ## Repo layout
 
 ```
-game/          the whole game: index.html and its ES modules
+index.html + src/  the whole game: index.html and its ES modules
 screenshots/   the staged JPEG gallery
 serve.ts       a tiny static server for local play
 main.ts        competition hand-in entrypoint (copies game/ + screenshots/,
